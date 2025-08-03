@@ -57,18 +57,3 @@ random-password-generator/
 - Safari
 - Edge
 
-## Lisans
-
-Bu proje MIT lisansı altında lisanslanmıştır.
-
-## Katkıda Bulunma
-
-1. Bu repository'yi fork edin
-2. Yeni bir branch oluşturun (`git checkout -b feature/yeni-ozellik`)
-3. Değişikliklerinizi commit edin (`git commit -am 'Yeni özellik eklendi'`)
-4. Branch'inizi push edin (`git push origin feature/yeni-ozellik`)
-5. Pull Request oluşturun
-
-## İletişim
-
-Sorularınız veya önerileriniz için issue açabilirsiniz. 
