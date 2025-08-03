@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rastgele Şifre Üretici</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <div class="password-generator">
+            <h1><i class="fas fa-key"></i> Rastgele Şifre Üretici</h1>
+            <p class="subtitle">Güvenli ve güçlü şifreler oluşturun</p>
+            
+            <div class="password-display">
+                <input type="text" id="password" readonly placeholder="Şifreniz burada görünecek">
+                <button id="copy-btn" title="Şifreyi Kopyala">
+                    <i class="fas fa-copy"></i>
+                </button>
+            </div>
+            
+            <div class="password-options">
+                <div class="option-group">
+                    <label for="length">Şifre Uzunluğu: <span id="length-value">12</span></label>
+                    <input type="range" id="length" min="4" max="50" value="12">
+                </div>
+                
+                <div class="checkbox-group">
+                    <label>
+                        <input type="checkbox" id="uppercase" checked>
+                        <span class="checkmark"></span>
+                        Büyük Harfler (A-Z)
+                    </label>
+                    
+                    <label>
+                        <input type="checkbox" id="lowercase" checked>
+                        <span class="checkmark"></span>
+                        Küçük Harfler (a-z)
+                    </label>
+                    
+                    <label>
+                        <input type="checkbox" id="numbers" checked>
+                        <span class="checkmark"></span>
+                        Sayılar (0-9)
+                    </label>
+                    
+                    <label>
+                        <input type="checkbox" id="symbols">
+                        <span class="checkmark"></span>
+                        Özel Karakterler (!@#$%^&*)
+                    </label>
+                </div>
+            </div>
+            
+            <div class="password-strength">
+                <span>Güvenlik Seviyesi:</span>
+                <div class="strength-bar">
+                    <div class="strength-fill" id="strength-fill"></div>
+                </div>
+                <span id="strength-text">Orta</span>
+            </div>
+            
+            <button id="generate-btn" class="generate-btn">
+                <i class="fas fa-magic"></i>
+                Yeni Şifre Oluştur
+            </button>
+            
+            <div class="password-history">
+                <h3>Son Oluşturulan Şifreler</h3>
+                <div id="history-list"></div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="toast" id="toast">
+        <span id="toast-message"></span>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html> 
