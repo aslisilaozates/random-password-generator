@@ -4,18 +4,18 @@ Modern ve kullanıcı dostu bir rastgele şifre üretici uygulaması. JavaScript
 
 ## Özellikler
 
-- 🔐 **Güvenli Şifre Üretimi**: Rastgele ve güçlü şifreler oluşturur
-- 📏 **Özelleştirilebilir Uzunluk**: 4-50 karakter arası şifre uzunluğu
-- 🎯 **Karakter Seçenekleri**: 
+-  **Güvenli Şifre Üretimi**: Rastgele ve güçlü şifreler oluşturur
+-  **Özelleştirilebilir Uzunluk**: 4-50 karakter arası şifre uzunluğu
+-  **Karakter Seçenekleri**: 
   - Büyük harfler (A-Z)
   - Küçük harfler (a-z)
   - Sayılar (0-9)
   - Özel karakterler (!@#$%^&*)
-- 💪 **Güvenlik Seviyesi**: Şifrenin güvenlik seviyesini gösterir
-- 📋 **Kopyalama**: Tek tıkla şifreyi panoya kopyalama
-- 📚 **Geçmiş**: Son oluşturulan 5 şifreyi saklar
-- 📱 **Responsive Tasarım**: Mobil cihazlarda da kullanılabilir
-- 🎨 **Modern UI**: Güzel ve kullanıcı dostu arayüz
+-  **Güvenlik Seviyesi**: Şifrenin güvenlik seviyesini gösterir
+-  **Kopyalama**: Tek tıkla şifreyi panoya kopyalama
+-  **Geçmiş**: Son oluşturulan 5 şifreyi saklar
+-  **Responsive Tasarım**: Mobil cihazlarda da kullanılabilir
+-  **Modern UI**: Güzel ve kullanıcı dostu arayüz
 
 ## Kullanım
 
@@ -56,4 +56,5 @@ random-password-generator/
 - Firefox
 - Safari
 - Edge
+
 
